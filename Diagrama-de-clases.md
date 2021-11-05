@@ -1,1 +1,1 @@
-https://github.com/dmejias08/Proyecto2_DatosI/blob/main/DiagramaClases.jpeg
+![](https://github.com/dmejias08/Proyecto2_DatosI/blob/main/DiagramaClases.jpeg)
