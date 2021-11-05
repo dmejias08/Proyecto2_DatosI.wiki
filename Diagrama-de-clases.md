@@ -1,0 +1,1 @@
+Diagrama conceptual realizado antes de la codificación:
