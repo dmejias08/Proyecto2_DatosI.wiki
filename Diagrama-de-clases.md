@@ -1,1 +1,1 @@
-![Descripcion](file:///Users/diana/OneDrive%20-%20Estudiantes%20ITCR/TEC/Semestres/IIS2021/NewSemester/Algoritmos%20y%20Estructuras%20de%20Datos/Proyecto2_DatosI/DiagramaClases.jpeg)
+!(file:///Users/diana/OneDrive%20-%20Estudiantes%20ITCR/TEC/Semestres/IIS2021/NewSemester/Algoritmos%20y%20Estructuras%20de%20Datos/Proyecto2_DatosI/DiagramaClases.jpeg)
